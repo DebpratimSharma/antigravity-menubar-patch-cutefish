@@ -1,0 +1,5 @@
+#!/bin/sh
+# Recheck the installed build and apply the fix only if still needed.
+set -eu
+here=$(CDPATH='' cd -P -- "$(dirname -- "$0")" && pwd)
+exec "$here/patch" "$@" --action update

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# Keep local IDE files and compressed backups out of commits.
+main.js
+*.js.gz
